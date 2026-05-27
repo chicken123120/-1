@@ -9,8 +9,8 @@ from datetime import datetime, timedelta
 # =========================
 # ТОКЕНЫ (впиши свои)
 # =========================
-BOT_TOKEN = "YOUR_BOT_TOKEN"
-OPENROUTER_API_KEY = "YOUR_OPENROUTER_KEY"
+BOT_TOKEN =  os.environ.get"YOUR_BOT_TOKEN"
+OPENROUTER_API_KEY =  os.environ.get"YOUR_OPENROUTER_KEY"
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
